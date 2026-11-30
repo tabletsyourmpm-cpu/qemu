@@ -1,0 +1,19 @@
+{
+  "name": "Tiny8",
+  "service": "qemu",
+  "containerEnv": {
+    "BOOT": "https://archive.org/download/Tiny8/Tiny8%20%28x64%29.iso"
+  },
+  "forwardPorts": [8006],
+  "portsAttributes": {
+    "8006": {
+      "label": "Web",
+      "onAutoForward": "notify"
+    }
+  },
+  "otherPortsAttributes": {
+    "onAutoForward": "ignore"
+  },
+  "dockerComposeFile": "../codespaces.yml",
+  "initializeCommand": "docker system prune --all --force"
+}
